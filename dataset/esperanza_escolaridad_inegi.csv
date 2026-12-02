@@ -1,0 +1,129 @@
+﻿nombre_entidad,ciclo_escolar,esperanza_escolaridad
+Aguascalientes,2021/2022,13.2
+Aguascalientes,2022/2023,13.3
+Aguascalientes,2023/2024,13.4
+Aguascalientes,2024/2025,13.7
+Baja California,2021/2022,13.5
+Baja California,2022/2023,13.6
+Baja California,2023/2024,13.7
+Baja California,2024/2025,14.0
+Baja California Sur,2021/2022,13.2
+Baja California Sur,2022/2023,13.2
+Baja California Sur,2023/2024,13.4
+Baja California Sur,2024/2025,13.7
+Campeche,2021/2022,13.2
+Campeche,2022/2023,13.3
+Campeche,2023/2024,13.5
+Campeche,2024/2025,13.9
+Coahuila de Zaragoza,2021/2022,13.3
+Coahuila de Zaragoza,2022/2023,13.4
+Coahuila de Zaragoza,2023/2024,13.4
+Coahuila de Zaragoza,2024/2025,14.0
+Colima,2021/2022,13.3
+Colima,2022/2023,13.3
+Colima,2023/2024,13.5
+Colima,2024/2025,14.0
+Chiapas,2021/2022,12.1
+Chiapas,2022/2023,12.1
+Chiapas,2023/2024,12.1
+Chiapas,2024/2025,12.3
+Chihuahua,2021/2022,13.5
+Chihuahua,2022/2023,13.4
+Chihuahua,2023/2024,13.4
+Chihuahua,2024/2025,13.8
+Ciudad de México,2021/2022,17.6
+Ciudad de México,2022/2023,17.7
+Ciudad de México,2023/2024,17.9
+Ciudad de México,2024/2025,20.4
+Durango,2021/2022,13.0
+Durango,2022/2023,13.1
+Durango,2023/2024,13.3
+Durango,2024/2025,13.5
+Guanajuato,2021/2022,12.9
+Guanajuato,2022/2023,13.0
+Guanajuato,2023/2024,13.1
+Guanajuato,2024/2025,13.5
+Guerrero,2021/2022,12.6
+Guerrero,2022/2023,12.6
+Guerrero,2023/2024,12.5
+Guerrero,2024/2025,12.6
+Hidalgo,2021/2022,13.8
+Hidalgo,2022/2023,13.8
+Hidalgo,2023/2024,13.8
+Hidalgo,2024/2025,13.9
+Jalisco,2021/2022,13.6
+Jalisco,2022/2023,13.6
+Jalisco,2023/2024,13.6
+Jalisco,2024/2025,13.8
+México,2021/2022,13.1
+México,2022/2023,13.3
+México,2023/2024,13.3
+México,2024/2025,13.5
+Michoacán de Ocampo,2021/2022,12.3
+Michoacán de Ocampo,2022/2023,12.6
+Michoacán de Ocampo,2023/2024,12.7
+Michoacán de Ocampo,2024/2025,12.7
+Morelos,2021/2022,13.4
+Morelos,2022/2023,13.5
+Morelos,2023/2024,13.6
+Morelos,2024/2025,13.9
+Nayarit,2021/2022,13.1
+Nayarit,2022/2023,13.1
+Nayarit,2023/2024,13.2
+Nayarit,2024/2025,13.5
+Nuevo León,2021/2022,13.5
+Nuevo León,2022/2023,13.5
+Nuevo León,2023/2024,13.4
+Nuevo León,2024/2025,14.5
+Oaxaca,2021/2022,12.0
+Oaxaca,2022/2023,11.9
+Oaxaca,2023/2024,12.7
+Oaxaca,2024/2025,12.6
+Puebla,2021/2022,13.6
+Puebla,2022/2023,13.7
+Puebla,2023/2024,13.8
+Puebla,2024/2025,14.4
+Querétaro,2021/2022,13.8
+Querétaro,2022/2023,13.7
+Querétaro,2023/2024,13.8
+Querétaro,2024/2025,14.2
+Quintana Roo,2021/2022,12.4
+Quintana Roo,2022/2023,12.7
+Quintana Roo,2023/2024,12.4
+Quintana Roo,2024/2025,12.7
+San Luis Potosí,2021/2022,13.0
+San Luis Potosí,2022/2023,13.1
+San Luis Potosí,2023/2024,13.1
+San Luis Potosí,2024/2025,13.3
+Sinaloa,2021/2022,14.1
+Sinaloa,2022/2023,14.4
+Sinaloa,2023/2024,14.5
+Sinaloa,2024/2025,15.1
+Sonora,2021/2022,13.6
+Sonora,2022/2023,13.6
+Sonora,2023/2024,13.7
+Sonora,2024/2025,14.0
+Tabasco,2021/2022,14.1
+Tabasco,2022/2023,14.2
+Tabasco,2023/2024,14.2
+Tabasco,2024/2025,14.8
+Tamaulipas,2021/2022,13.4
+Tamaulipas,2022/2023,13.7
+Tamaulipas,2023/2024,13.8
+Tamaulipas,2024/2025,14.0
+Tlaxcala,2021/2022,13.2
+Tlaxcala,2022/2023,13.4
+Tlaxcala,2023/2024,13.5
+Tlaxcala,2024/2025,13.5
+Veracruz de Ignacio de la Llave,2021/2022,12.4
+Veracruz de Ignacio de la Llave,2022/2023,12.6
+Veracruz de Ignacio de la Llave,2023/2024,12.7
+Veracruz de Ignacio de la Llave,2024/2025,13.1
+Yucatán,2021/2022,13.4
+Yucatán,2022/2023,13.8
+Yucatán,2023/2024,13.0
+Yucatán,2024/2025,13.7
+Zacatecas,2021/2022,13.3
+Zacatecas,2022/2023,13.4
+Zacatecas,2023/2024,13.3
+Zacatecas,2024/2025,13.3

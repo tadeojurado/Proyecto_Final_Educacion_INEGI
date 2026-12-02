@@ -1,0 +1,8 @@
+pandas
+selenium
+webdriver-manager
+beautifulsoup4
+mysql-connector-python
+sqlalchemy
+streamlit
+plotly
